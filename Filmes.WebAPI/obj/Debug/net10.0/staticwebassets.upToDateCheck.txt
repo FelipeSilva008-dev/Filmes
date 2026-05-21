@@ -1,0 +1,5 @@
+wwwroot\imagens\bc9754ee-8e72-455d-abc9-065648ba0a1b.png
+wwwroot\imagens\94142363-213a-454a-8492-2b3ed538f7fb.png
+wwwroot\imagens\2ec48364-fd02-4993-852e-cac8f4a777d8.png
+wwwroot\imagens\ec7c440b-b2a2-448c-bb51-e724fcd6c764.png
+wwwroot\imagens\ed1e1963-fe34-4833-9fc4-21c874a5a332.png
